@@ -1,0 +1,11 @@
+project: pretty-midi
+target: fuzz-midi
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-midi/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz-midi
+    libfuzzer: true
+    timeout: 25
